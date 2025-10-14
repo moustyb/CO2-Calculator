@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>🚴 Bike & Save: CO₂ + Cash Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>🚴 CO2 Calculator v3</h1>
+    <p class="subtitle">Every pedal stroke = cleaner air + fuller wallet 💚💰</p>
+
+    <form id="calcForm">
+      <label for="miles">Biked miles per day 🚲</label>
+      <input id="miles" type="number" min="0" step="0.1" placeholder="e.g., 5.5" required />
+
+      <label for="vehicle">Your car's emissions 🚗</label>
+      <select id="vehicle">
+        <option value="404">Average car (~404 g/mile)</option>
+        <option value="320">Compact car (~320 g/mile)</option>
+        <option value="500">SUV or truck (~500 g/mile)</option>
+      </select>
+
+      <label for="fuel">Fuel cost per gallon (USD) ⛽</label>
+      <input id="fuel" type="number" min="0" step="0.01" value="3.80" required />
+
+      <button type="submit">Calculate My Savings! 🌱</button>
+    </form>
+
+    <p class="note">💡 Based on U.S. avg. emissions.</p>
+
+    <section id="results" class="hidden">
+      <div id="congrats" class="hidden medal"></div>
+      <h2>🌍 Your Eco & Cash Savings</h2>
+      <ul id="outputList" class="fancy-list"></ul>
+      <p class="wisdom">"A penny saved is a penny earned!" — Benjamin Franklin 🇺🇸</p>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
